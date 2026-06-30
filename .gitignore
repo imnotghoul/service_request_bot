@@ -1,0 +1,11 @@
+.env
+*.db
+**pycache**/
+.venv/
+venv/
+.idea/
+.vscode/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
